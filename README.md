@@ -1,6 +1,6 @@
 # Hola, soy Adiel 👋
 
-Estudiante de **Ingeniería Informática** en el TecNM Iztapalapa III (3er semestre), Ciudad de México.
+Estudiante de **Ingeniería Informática** en el TecNM Iztapalapa III (4to semestre), Ciudad de México.
 
 ![Estudiante](https://img.shields.io/badge/Estudiante-Ingeniería%20Informática-blue?style=for-the-badge&logo=github&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
